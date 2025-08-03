@@ -1,16 +1,23 @@
-# morsecode_messenger
+# Morse Messenger 🔐
 
-A new Flutter project.
+A Flutter app to convert text to Morse code (and vice versa) with audio playback and optional AES encryption using a password. Securely communicate in Morse!
 
-## Getting Started
+### Features
+- 📡 Text ↔ Morse Code Converter
+- 🔊 Dot/Dash Audio Playback
+- 🔐 Encrypt/Decrypt messages with a password
+- 📋 Copy to Clipboard
 
-This project is a starting point for a Flutter application.
+### Screenshots
+_Coming soon_
 
-A few resources to get you started if this is your first Flutter project:
+### Getting Started
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+1. Clone the repo
+2. Run `flutter pub get`
+3. Add your `assets/sounds/dot.wav` and `dash.wav`
+4. `flutter run`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+Contributions welcome!
